@@ -1,0 +1,13 @@
+__pycache__/
+*.egg-info/
+*.db
+.env
+eval-report*.json
+.pytest_cache/
+.venv/
+venv/
+.DS_Store
+.coverage
+htmlcov/
+.mypy_cache/
+.ruff_cache/
